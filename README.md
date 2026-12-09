@@ -4,6 +4,16 @@ An **Unreal Engine 5.8** (C++ & Blueprints) action-RPG prototype featuring a mod
 
 ---
 
+## Documentation
+
+- **[Technical Architecture](docs/ARCHITECTURE.md)** — C++ inventory/equipment fragments, `GameplayTags`, interaction/locomotion setup, and the `SQLiteCore` 3NF persistence layer.
+- **[Game Design Overview](docs/GAME_DESIGN.md)** — Slavic-mythology survival-horror vision, *Kharakternyk* protagonist, day/night micro-loop, boss macro-arc, spirits, and inspirations (*Prey*, *Deathloop*, *Medieval Dynasty*).
+- **[Development Roadmap](docs/ROADMAP.md)** — Current prototype status alongside planned combat, procedural world generation (chunks, Voronoi, Marching Cubes), and settlement systems.
+- **[SQLite Schema](Database/schema.sql)** — Full DDL/DML script (10 tables, 3 indexes, 2 views, 2 triggers, seed data).
+- **[Coursework Materials](Coursework/)** — UML/ER diagrams and PIE/SQLite verification screenshots.
+
+---
+
 ## Project Goals
 
 1. **Modular Item & Equipment Architecture**: Build a scalable, data-driven inventory and equipment system in UE5 using `UItemDefinition`, `UItemInstance`, `UInventoryItemFragment` subclasses, and `GameplayTags`.
